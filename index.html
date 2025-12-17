@@ -1,0 +1,83 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="pt"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;Usability Score&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>body { font-family: sans-serif; padding: 16px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>h2 { margin-top: 32px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.question { margin-bottom: 20px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.scale label { margin-right: 8px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>button { padding: 12px; width: 100%; margin-top: 20px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.result { margin-top: 30px; background: #f5f5f5; padding: 16px; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h1&gt;Usability Test&lt;/h1&gt;</p>
+<p class="p1">&lt;p&gt;1 = Discordo totalmente · 5 = Concordo totalmente&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h2&gt;Escolher a loja&lt;/h2&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="question" data-question="q1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p&gt;&lt;strong&gt;Encontrei restaurantes para comer facilmente&lt;/strong&gt;&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p&gt;Keeta:&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="scale"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;label&gt;&lt;input type="radio" name="q1_keeta" value="1"&gt;1&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;label&gt;&lt;input type="radio" name="q1_keeta" value="2"&gt;2&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;label&gt;&lt;input type="radio" name="q1_keeta" value="3"&gt;3&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;label&gt;&lt;input type="radio" name="q1_keeta" value="4"&gt;4&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;label&gt;&lt;input type="radio" name="q1_keeta" value="5"&gt;5&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p&gt;99 Food:&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="scale"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;label&gt;&lt;input type="radio" name="q1_99" value="1"&gt;1&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;label&gt;&lt;input type="radio" name="q1_99" value="2"&gt;2&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;label&gt;&lt;input type="radio" name="q1_99" value="3"&gt;3&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;label&gt;&lt;input type="radio" name="q1_99" value="4"&gt;4&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;label&gt;&lt;input type="radio" name="q1_99" value="5"&gt;5&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button onclick="calculate()"&gt;查看结果&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="result" id="result"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1">function calculate() {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const keeta = document.querySelector('input[name="q1_keeta"]:checked')?.value;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const food99 = document.querySelector('input[name="q1_99"]:checked')?.value;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (!keeta || !food99) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>alert("请完成评分");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById("result").innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Keeta 平均分：${keeta}&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;99 Food 平均分：${food99}&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>`;</p>
+<p class="p1">}</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
